@@ -5,7 +5,7 @@ inputs:
   java-version:
     description: Temurin JDK version.
     required: false
-    default: '25.0.5'
+    default: '25'
   sbt-runner-version:
     description: sbt runner version.
     required: false
